@@ -8,7 +8,8 @@
 ![Stars](https://img.shields.io/github/stars/Najinatorr/NovaLite)
 ![Languages](https://img.shields.io/badge/Languages-English%20%7C%20Dutch-purple)
 
-[Download Nova Lite 1.1.0 for Windows](https://github.com/Najinatorr/NovaLite/releases/download/v1.1.0/NovaLite-1.1.0-Setup.zip) · [Release notes](https://github.com/Najinatorr/NovaLite/releases/tag/v1.1.0)
+[![Download](https://img.shields.io/badge/Download_Nova_Lite-Windows-00A98F?style=for-the-badge)](https://github.com/Najinatorr/NovaLite/releases/download/v1.1.0/NovaLite-1.1.0-Setup.zip)
+[![Release Notes](https://img.shields.io/badge/Release_Notes-1.1.0-5865F2?style=for-the-badge)](https://github.com/Najinatorr/NovaLite/releases/tag/v1.1.0)
 
 **Windows · 1.1.0 test build · English and Dutch**
 
