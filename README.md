@@ -1,5 +1,12 @@
 # Nova Lite
 
+![Release](https://img.shields.io/github/v/release/Najinatorr/NovaLite)
+![Downloads](https://img.shields.io/github/downloads/Najinatorr/NovaLite/total)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue)
+![License](https://img.shields.io/github/license/Najinatorr/NovaLite)
+![Stars](https://img.shields.io/github/stars/Najinatorr/NovaLite)
+![Languages](https://img.shields.io/badge/Languages-English%20%7C%20Dutch-purple)
+
 [Download Nova Lite 1.1.0 for Windows](https://github.com/Najinatorr/NovaLite/releases/download/v1.1.0/NovaLite-1.1.0-Setup.zip) · [Release notes](https://github.com/Najinatorr/NovaLite/releases/tag/v1.1.0)
 
 **Windows · 1.1.0 test build · English and Dutch**
