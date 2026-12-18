@@ -57,5 +57,17 @@ Run the [test checklist](docs/TESTING.md) and report the first failing step. Nev
 
 Unofficial community project. No affiliation with or endorsement by SteelSeries. Device names identify the compatible hardware. See the [protocol reference](https://github.com/TimP4w/HaloDaemon-plugins/blob/main/steelseries_arctis/docs/protocol.md) and the [installation guide](Leesmij.txt).
 
-The project owner has not selected a source license. No redistribution or modification license is granted in this preview.
+## License
+
+Nova Lite is free and open-source software licensed under the
+[GNU General Public License v3.0](LICENSE).
+
+Contributions, suggestions and bug reports are welcome.
+
+## Support the project
+
+If you find Nova Lite useful, consider giving this repository
+a ⭐ on GitHub.
+
+Your feedback helps improve Nova Lite for everyone.
 
