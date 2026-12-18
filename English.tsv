@@ -1,0 +1,454 @@
+﻿USB-lijst niet beschikbaar.	USB device list unavailable.
+USB-interface niet toegankelijk (Windows	Cannot access USB interface (Windows
+Windows kan de USB-interface niet uitlezen.	Windows cannot read the USB interface.
+Onbekend USB-profiel. Geen wijzigingen gedaan.	Unknown USB profile. No changes made.
+Afwijkende USB-rapportlengte. Invoer	Unexpected USB report length. Input
+, uitvoer	, output
+. Geen wijzigingen gedaan.	. No changes made.
+USB bezet of toegang geweigerd. Sluit GG en probeer opnieuw.	USB is busy or access was denied. Close GG and try again.
+Onvolledig antwoord.	Incomplete response.
+Geen USB-antwoord bij	No USB response while
+lezen	reading
+verzenden	sending
+Status B0	Status B0
+Instellingen 20	Settings 20
+Onbekend antwoord. Controleer de firmwareversie.	Unknown response. Check the firmware version.
+Basisstation gevonden. Headset offline of onbekende status (0x	Base station found. Headset offline or unknown status (0x
+Basisstation bereikbaar. Controleer de 2,4 GHz-verbinding van de headset.	Base station reachable. Check the headset's 2.4 GHz connection.
+Verbinding controleren...	Checking connection...
+Uit	Off
+Transparant	Transparency
+Laag	Low
+Midden	Medium
+Hoog	High
+Snelheid	Speed
+Bereik	Range
+Eigen curve	Custom
+Nova Lite draait al. Open de app via het systeemvak.	Nova Lite is already running. Open it from the system tray.
+Ruisonderdrukking	Noise control
+Transparantie	Transparency
+Eigen stem	Sidetone
+Microfoonvolume	Mic volume
+Microfoonled	Mic LED
+Draadloos	Wireless
+Automatisch toepassen...	Applying automatically...
+Basisstation bereikbaar. Controleer de 2,4 GHz-verbinding.	Base station reachable. Check the 2.4 GHz connection.
+Headset uitlezen...	Reading headset...
+Wijzigingen controleren...	Checking changes...
+Herstart aangevraagd	Restart requested
+USB reageert nog niet.	USB is not responding yet.
+USB reageert na de opdracht.	USB responded after the command.
+Geen antwoord van de headset	No response from the headset
+Wijziging niet bevestigd. Controleer na herstel de instellingen.	Change not confirmed. Check your settings after reconnecting.
+gedempt	muted
+Instellingen uitgelezen	Settings read
+Waarden bevestigd	Values confirmed
+Afwijking	Mismatch
+(controle	(check
+Controleer de terugmelding	Check the reported value
+Automatisch toepassen aan	Auto-apply enabled
+Toegepast en gecontroleerd	Applied and verified
+ingesteld op	set to
+. De headset meldt	. Headset reports
+. De uitgelezen waarde staat in beeld.	. The reported value is shown.
+Zie Wijzigingen voor de overige waarden.	See Changes for other values.
+USB opnieuw verbonden. Actuele waarden getoond. Zie Wijzigingen.	USB reconnected. Current values shown. See Changes.
+Elke wijziging wordt automatisch toegepast. Kies Transparant voor het niveau of Eigen curve voor de equalizerbanden.	Changes apply automatically. Choose Transparency to adjust its level or Custom to edit EQ bands.
+meer	more
+Meerdere Nova-audioapparaten actief. Kies één basisstation.	Multiple Nova audio devices active. Use one base station.
+Nova niet actief	Nova inactive
+Gedempt	Muted
+Aan	On
+bleef op	stayed at
+demping geweigerd.	mute request rejected.
+Windows-microfoon	Windows mic
+Nova / alle apps	Nova / all apps
+App gesloten. Vernieuw de mixer.	App closed. Refresh the mixer.
+Niet bevestigd bij	Not confirmed for
+Vernieuw de mixer.	Refresh the mixer.
+Audioverbinding gewijzigd. Vernieuw de mixer.	Audio connection changed. Refresh the mixer.
+Nova-uitvoer niet beschikbaar.	Nova output unavailable.
+Microfoon niet beschikbaar.	Microphone unavailable.
+Een app is niet toegankelijk.	An app is unavailable.
+Geen toegang tot audiosessies.	Cannot access audio sessions.
+Alle apps staan op nul. Verhoog eerst een losse app.	All apps are at zero. Turn up an individual app first.
+Speel geluid af via de Nova en klik op Mixer vernieuwen.	Play audio through the Nova and refresh the mixer.
+Groen geeft geluid aan. Discord bundelt video en spraak op de Nova. Alle apps behoudt de verhoudingen.	Green indicates audio. Discord groups voice and video. All apps keeps relative levels.
+Nova Lite openen	Open Nova Lite
+Microfoon aan / uit	Toggle microphone
+Afsluiten	Exit
+Systeemgeluiden	System sounds
+van	of
+sessies niet bevestigd.	sessions not confirmed.
+Nieuwe Discord-sessie niet bevestigd.	New Discord session not confirmed.
+Compacte HUD (Ctrl + H)	Compact HUD (Ctrl + H)
+Wijzigingen	Changes
+Recente wijzigingen	Recent changes
+Minimaliseren naar systeemvak	Minimize to tray
+Herstellen	Restore
+Vergroten	Maximize
+Draaien hervatten	Resume rotation
+Draaien pauzeren	Pause rotation
+USB   /   ALLEEN STATUS	USB   /   STATUS ONLY
+VERBONDEN   /   USB	CONNECTED   /   USB
+VERBINDEN...	CONNECTING...
+GEEN VERBINDING	DISCONNECTED
+Reserve	Spare
+Mic aan	Mic on
+Mic gedempt	Mic muted
+Headset opnieuw uitlezen	Read headset again
+Sleep een punt om de band aan te passen.	Drag a point to adjust a band.
+Kies Eigen curve om de banden te wijzigen.	Choose Custom to edit the bands.
+Geen Nova-uitvoer	No Nova output
+Geen microfoon	No microphone
+Alle apps	All apps
+Windows-microfoon aan of uit	Toggle Windows mic
+Demping opheffen	Unmute
+Dempen	Mute
+Headset gedempt	Headset muted
+Pc-volume	PC volume
+Volumemixer	Volume mixer
+Mixer vernieuwen	Refresh mixer
+Omhoog	Up
+Omlaag	Down
+Start een app en speel geluid af via de Nova.	Open an app and play audio through the Nova.
+Geluid actief	Audio active
+Klik op een icoon om te dempen	Click an icon to mute
+Telefoonmix actief   /   Herstel het volume via Bluetooth	Phone mix active   /   Restore volume under Bluetooth
+De pc-mixer regelt alleen audio via de Nova op Windows.	The PC mixer only controls Nova audio on Windows.
+Wijzigingen worden op de headset opgeslagen.	Settings are saved to the headset.
+Terug	Back
+Deze sessie    /    gevraagd → teruggelezen	This session    /    requested → reported
+Nog geen wijzigingen	No changes yet
+vermeldingen	entries
+Ouder	Older
+Nieuwer	Newer
+Uit via beide	Both muted
+Uit via headset	Headset muted
+Uit via Windows	Windows muted
+Mic onbekend	Mic unknown
+Accu headset	Headset battery
+Fysieke mic	Physical mic
+aan	on
+Status beschikbaar. Nieuwe poging volgt.	Status available. Retrying.
+Nieuwe poging volgt automatisch.	Retrying automatically.
+Alleen status beschikbaar	Status only
+USB opnieuw verbinden	Reconnecting USB
+Verbinding weg. Openstaande wijzigingen geannuleerd.	Disconnected. Pending changes canceled.
+Voorkeuren niet leesbaar.	Unable to read preferences.
+Bewaren mislukt. De verandering geldt voor deze sessie.	Could not save. This change only applies to this session.
+Ctrl + Alt + M is niet beschikbaar. Controleer andere apps.	Ctrl + Alt + M is unavailable. Check other apps.
+Windows-microfoon niet bereikbaar.	Windows mic unavailable.
+Speelt af	Playing
+Verbonden	Connected
+Niet verbonden	Disconnected
+Onbekend	Unknown
+Nova Lite / Accu bijna leeg	Nova Lite / Low battery
+|   Reserve	|   Spare
+• Wissel de accu	• Swap batteries
+• Controleer de reserveaccu	• Check spare battery
+Mixer niet beschikbaar.	Mixer unavailable.
+Geen andere actieve pc-app gevonden.	No other active PC apps found.
+pc-sessie(s) zachter. Discord blijft gelijk.	PC session(s) lowered. Discord unchanged.
+Overgeslagen:	Skipped:
+hersteld.	restored.
+gewijzigd of niet beschikbaar.	changed or unavailable.
+2,4 GHz	2.4 GHz
+Bluetooth en telefoonmix	Bluetooth and phone mix
+Opties	Options
+Algemene instellingen	General settings
+Voorkeuren op deze pc	Preferences on this PC
+Altijd op de voorgrond	Always on top
+Houd Nova Lite boven andere vensters.	Keep Nova Lite above other windows.
+Draaiend 3D-model	Rotating 3D model
+Pauzeert automatisch in het systeemvak.	Pauses automatically in the system tray.
+Accuwaarschuwing	Low battery alert
+Een melding zodra de accu op 25% of lager staat.	Notify me when the battery reaches 25% or less.
+Demp de Windows-microfoon of zet hem weer aan, ook tijdens het gamen.	Mute or unmute the Windows mic, even while gaming.
+De fysieke dempknop blijft onafhankelijk van Windows en Discord.	The physical mute button works independently of Windows and Discord.
+Telefoonmix	Phone mix
+Automatisch aan	Auto on
+Automatisch uit	Auto off
+Bij telefoonaudio gaan pc-apps zachter. Discord blijft gelijk.	Phone audio lowers PC apps. Discord stays at its current volume.
+Kies hoeveel volume pc-apps behouden. Discord blijft gelijk.	Choose how much PC volume to keep. Discord stays at its current volume.
+Volume herstellen	Restore volume
+Pc zachter zetten	Lower PC volume
+Automatisch volgt het starten en stoppen van Bluetooth-audio.	Automatically follows Bluetooth playback.
+Bluetooth op je telefoon	Bluetooth on your phone
+Laat 2,4 GHz aan voor Discord. Kies de Nova als audio-uitvoer op je telefoon.	Keep 2.4 GHz on for Discord. Select Nova as your phone's audio output.
+Bluetoothknop: 1 seconde voor aan of uit. Koppelen: vanuit Bluetooth uit 4 seconden vasthouden.	Hold Bluetooth for 1 second to switch on or off. To pair, hold for 4 seconds with Bluetooth off.
+Een druk voor afspelen of pauze, twee voor het volgende nummer, drie voor het vorige.	Press once to play or pause, twice for the next track, three times for the previous one.
+Geen actuele USB-meting	No current USB reading
+Eerst	Before
+/   Nu	/   Now
+onbekend	unknown
+Waarde vastleggen	Capture value
+Meting wissen	Clear reading
+De headset ontvangt Bluetooth-audio. Regel het volume op je telefoon.	Bluetooth audio is playing. Adjust volume on your phone.
+Er is een apparaat verbonden. Er speelt geen Bluetooth-audio.	A device is connected. No Bluetooth audio is playing.
+Bluetooth staat aan, maar er is geen apparaat verbonden.	Bluetooth is on. No device is connected.
+Bluetooth staat uit op de headset.	Bluetooth is off on the headset.
+Na USB-herstel nog geen bevestiging. Pauzeer en hervat je muziek op de telefoon.	Unconfirmed after USB recovery. Pause and resume music on your phone.
+Geen herkenbare afspeelstatus ontvangen.	No recognized playback status received.
+HUD losmaken	Unpin HUD
+HUD op de voorgrond houden	Keep HUD on top
+Naar systeemvak	Minimize to tray
+Terug naar groot venster (Ctrl + H)	Back to main window (Ctrl + H)
+Verbinden...	Connecting...
+Mic Windows	Windows mic
+Demping opheffen /	Unmute /
+Dempen /	Mute /
+Speel geluid af via de Nova om hier apps te zien.	Play audio through the Nova to see apps here.
+USB opnieuw uitlezen	Read USB again
+Sleep of scroll per band  /  ±10 dB	Drag or scroll each band  /  ±10 dB
+Resterend pc-volume  /  Discord blijft gelijk	PC volume to keep  /  Discord unchanged
+Bluetooth onzeker. Pauzeer en hervat de muziek.	Bluetooth uncertain. Pause and resume music.
+Automatisch volgt de Bluetooth-audio.	Auto follows Bluetooth playback.
+Nu	Now
+Groot venster op voorgrond	Main window on top
+3D-model in groot venster	Rotate model in main window
+Microfoon via Ctrl + Alt + M	Ctrl + Alt + M mic shortcut
+De punaise bovenin geldt alleen voor de HUD.	The pin above only affects the HUD.
+Voorkeur niet opgeslagen.	Could not save preference.
+uur	hours
+Nog aan het leren	Learning
+Meting gestopt. Open Microfoontest opnieuw.	Meter stopped. Reopen Mic test.
+Niet alle apps bereikbaar.	Some apps are unavailable.
+FiveM actief	FiveM active
+Discord actief	Discord active
+Bluetooth speelt	Bluetooth playing
+Microfoon gedempt	Microphone muted
+Accu ≤ 25%	Battery ≤ 25%
+Vanaf tijdstip	From time
+USB beschikbaar	USB available
+Toon mini-HUD	Show Mini-HUD
+Toon groot venster	Show main window
+Pc zachter	Lower PC volume
+Windows-mic dempen	Mute Windows mic
+Melding	Notification
+• omgekeerd	• inverted
+Regel	Rule
+Regel mislukt	Rule failed
+Accu	Battery
+Tijd	Time
+●  USB verbonden	●  USB connected
+ms per uitlezing	ms per reading
+storingsmeldingen     •	errors     •
+Volledig gemeten stappen	Full steps measured
+•     Reserve	•     Spare
+•     Verbonden sinds	•     Connected since
+Afgespeeld	Played
+onderbreking	interruption
+onderbrekingen	interruptions
+Verbinding	Connection
+Microfoontest	Mic test
+Activiteit	Activity
+Basisstation	Base station
+Regels	Rules
+Telefoon	Phone
+Opstarten	Startup
+Prestaties	Performance
+NOVA    /    DIAGNOSE	NOVA    /    DIAGNOSTICS
+Apparaatcontrole en testrapport	Device check and test report
+Opnieuw verbinden	Reconnect
+USB-bediening herstellen…	Restart USB control…
+Bij aanhoudende fouten. Windows kan om toestemming vragen. Audio en microfoon kunnen kort wegvallen.	For persistent errors. Windows may ask for permission. Audio and mic may briefly drop out.
+USB bij opstartfout één keer herstellen (Windows-toestemming)	Try USB recovery once at startup (Windows permission)
+Extra opstartcontrole en melding bij aanhoudende storing	Extra startup check and notification for persistent errors
+Controleer actieve SteelSeries-processen	Check running SteelSeries processes
+Geen SteelSeries-processen gevonden.	No SteelSeries processes found.
+Actief betekent niet dat USB geblokkeerd wordt.	A running process does not mean USB is blocked.
+Lokaal foutenlogboek bekijken	View local error log
+Nog geen meldingen.	No messages yet.
+GAME     ←     100 = oorspronkelijke mix     →     CHAT	GAME     ←     100 = original mix     →     CHAT
+Oorspronkelijke mix herstellen	Restore original mix
+Chat-apps, gescheiden door komma’s. Overige apps zijn game.	Separate chat apps with commas. All other apps count as game audio.
+F8 ingedrukt houden om pc-apps zachter te zetten	Hold F8 to lower PC app volume
+Ook tijdelijk Transparant kiezen via de headset	Temporarily enable Transparency on the headset too
+F8 blijft beschikbaar voor andere apps. Transparantie gebruikt de normale opslag van het basisstation. Bij kort of vaak indrukken liever uit laten. Bij verbindingsverlies kan handmatig herstel nodig zijn.	F8 stays available to other apps. Transparency uses the base station's normal storage. Leave it off for frequent or brief presses. You may need to restore it manually after a disconnect.
+ACCU    /    BLUETOOTH	BATTERY    /    BLUETOOTH
+Verbruiksmodel wissen	Reset battery estimate
+BASISSTATION    /    EXPERIMENTEEL	BASE STATION    /    EXPERIMENTAL
+Automatisch uitschakelen	Auto power off
+Nooit	Never
+1 minuut	1 minute
+5 minuten	5 minutes
+10 minuten	10 minutes
+15 minuten	15 minutes
+30 minuten	30 minutes
+60 minuten	60 minutes
+Timer toepassen	Apply timer
+OLED-helderheid	OLED brightness
+Helderheid verzenden	Set brightness
+Volledig scherm	Full display
+Eenvoudig scherm	Simple display
+Schermmodus verzenden	Set display mode
+Schermkeuzes zijn gewenste waarden. Controleer het scherm op het basisstation.	Display settings are requested values. Check the base station screen.
+Mini-HUD openen	Open Mini-HUD
+HUD-formaat (%)	HUD size (%)
+Dekking (%)	Opacity (%)
+Verticale mini-HUD	Vertical Mini-HUD
+Uitklappen bij aanwijzen	Expand on hover
+Kies en orden maximaal vier velden uit Accu, Reserve, Mic, BT, Tijd en Volume. Gebruik komma’s.	Choose up to four fields in order. Separate Battery, Spare, Mic, BT, Time and Volume with commas.
+Wijzigingen gelden bij opnieuw openen.	Changes apply when you reopen the Mini-HUD.
+Regel actief	Rule enabled
+Wanneer	When
+Voorwaarde omkeren	Invert condition
+Eenmalig uitvoeren zodra de voorwaarde geldt	Run once when the condition is met
+Beginuur (0–23)	Start hour (0–23)
+Keuze bij EQ of ruisonderdrukking	EQ or noise control setting
+Actief betekent een aanwezige audiosessie. Maak voor herstel een tweede regel. De regel werkt ook bij opstarten.	Active means an audio session exists. Add a second rule to restore settings. Rules also run at startup.
+NOVA LITE    /    PRESTATIES	NOVA LITE    /    PERFORMANCE
+Nieuwe meting	New measurement
+Meting per seconde zolang deze pagina zichtbaar is. CPU is het aandeel van Nova Lite op de hele pc. RAM is het fysieke werkgeheugen van de app.	Measured every second while this page is visible. CPU shows Nova Lite's share of total CPU usage. RAM shows physical memory used.
+STARTWEERGAVE	STARTUP VIEW
+Normaal	Normal
+Systeemvak	System tray
+Vertraging bij aanmelden	Sign-in delay
+Direct	Immediately
+5 seconden	5 seconds
+10 seconden	10 seconds
+20 seconden	20 seconds
+Starten met Windows inschakelen	Enable startup with Windows
+Starten met Windows uitschakelen	Disable startup with Windows
+Positie van groot venster onthouden	Remember main window position
+Kies na het wijzigen van de vertraging opnieuw Inschakelen. Windows kan deze opdracht apart blokkeren.	After changing the delay, enable startup again. Windows may block startup separately.
+Wacht tot de uitlezing klaar is.	Wait for the current reading to finish.
+Geen uniek actief Nova-basisstation gevonden.	No unique active Nova base station found.
+Alleen de USB-bediening van de Nova herstarten?	Restart only the USB controls of the Nova?
+Geluid en microfoon kunnen kort wegvallen.	Audio and microphone may briefly drop out.
+USB-bediening herstellen	Restart USB control
+Annuleren	Cancel
+Windows vraagt om een pc-herstart.	Windows requires a PC restart.
+Windows ondersteunt deze herstart niet.	Windows does not support this restart.
+Herstart aangevraagd. Verbinding controleren…	Restart requested. Checking connection…
+Windows-code	Windows code
+Wacht op de USB-verbinding.	Wait for the USB connection.
+Bezig…	Working…
+Headset offline.	Headset offline.
+Timer bevestigd.	Timer confirmed.
+Timer niet bevestigd.	Timer not confirmed.
+Verzonden. Controleer het OLED-scherm.	Sent. Check the OLED screen.
+Meer dan één Nova-microfoon gevonden.	Multiple Nova microphones found.
+Geen herkenbare Nova-microfoon gevonden.	No recognizable Nova microphone found.
+Controleer microfoontoegang en beschikbaarheid.	Check microphone permissions and availability.
+Opnemen mislukt.	Recording failed.
+●  Opname loopt…	●  Recording…
+NOVA    /    MICROFOON	NOVA    /    MICROPHONE
+Spreek om het niveau te controleren.	Speak to check the level.
+Live meting actief zolang deze pagina open is. Alleen een handmatige opname kun je terugluisteren.	Live level while this page is open. Only a manual recording can be played back.
+5 seconden opnemen	Record 5 seconds
+10 seconden opnemen	Record 10 seconds
+Terugluisteren via standaarduitvoer	Play through default output
+Stoppen en wissen	Stop and clear
+Gewist	Cleared
+Meting gestopt.	Measurement stopped.
+Opname klaar. Je kunt nu terugluisteren.	Recording ready for playback.
+Niveau	Level
+Piek	Peak
+Geen live meting beschikbaar.	Live level unavailable.
+Accentkleur kiezen	Choose accent color
+Accentkleur	Accent color
+Mini-HUD    /    Kies een tint en sleep in het kleurvlak	Mini-HUD    /    Pick a hue and drag in the color area
+VOORBEELD	PREVIEW
+Huidig	Current
+Nieuw	New
+Voer zes hextekens in	Enter six hex digits
+Laag contrast op donker	Low contrast on dark backgrounds
+↺   Nova-standaard	↺   Nova default
+Toepassen	Apply
+QR-indeling	QR layout
+Basisstation reageert niet. Open Studio en kies Verbinding voor USB-herstel.	Base station not responding. Open Studio and choose Connection for USB recovery.
+CPU nu	CPU now
+Meten…	Measuring…
+CPU gemiddeld	CPU average
+RAM nu	RAM now
+RAM gemiddeld	RAM average
+Hoogste meting	Peak memory
+Maak een nieuw iPhone-certificaat voor dit adres.	Create a new iPhone certificate for this address.
+Onvolledig certificaat.	Incomplete certificate.
+Toon het huidige certificaat om het op je iPhone te installeren. Vervangen vereist een nieuw profiel op je iPhone.	Show your current certificate to install it on your iPhone. Replacing it requires a new profile on your iPhone.
+iPhone-certificaat	iPhone certificate
+Tonen	Show
+Vervangen	Replace
+Je huidige certificaat en telefoonkoppeling worden vervangen. Verwijder na afloop het oude Nova-profiel van je iPhone.	Your existing certificate and pairing will be replaced. Remove the old Nova profile from your iPhone afterwards.
+Certificaat vernieuwen	Renew certificate
+Controleer vóór installatie de SHA-256 van	Before installing, verify the SHA-256 fingerprint of
+Zie Leesmij.txt voor installatie. Deel alleen dit .cer-bestand.	See Leesmij.txt for installation. Only share this .cer file.
+Certificaat opgeslagen. Open deze map via Win + R\n%LOCALAPPDATA%\\NovaLite\\iPhone	Certificate saved. Open this folder with Win + R\n%LOCALAPPDATA%\\NovaLite\\iPhone
+V E R S I E    1 . 0 . 2	V E R S I O N    1 . 0 . 2
+Sluiten	Close
+Nova Lite starten bij aanmelden	Start Nova Lite at sign-in
+De bestaande Windows-opdracht is onbekend en blijft ongewijzigd.	The existing Windows command is unknown and will be left unchanged.
+De bestaande snelkoppeling is van een ander programma.	The existing shortcut belongs to another program.
+Windows kon de snelkoppeling niet opslaan.	Windows could not save the shortcut.
+Bestaande opstartopdracht overgezet naar de geïnstalleerde versie.	Existing startup command migrated to the installed version.
+Controleer Opstarten.	Check Startup.
+·   Opstartopdracht ingesteld voor deze installatie.	·   Startup configured for this installation.
+Bestaande opdracht gevonden. Klik op Inschakelen om het huidige pad te gebruiken.	Existing command found. Click Enable to use the current path.
+·   Starten met Windows staat uit.	·   Startup with Windows is off.
+Windows kon de bestaande opstartopdracht niet uitlezen.	Windows could not read the previous startup command.
+Wacht op accugegevens	Waiting for battery data
+Meting gepauzeerd	Measurement paused
+Wacht op de volgende daling	Waiting for the next drop
+Meet nu een volledige stap van 12,5%	Measuring a full 12.5% step
+De schatting leert van volledige stappen van 12,5% tijdens gebruik. Bluetooth-tijden gelden voor deze sessie.	The estimate learns from full 12.5% drops during use. Bluetooth times cover this session only.
+De Bluetooth-status is na USB-herstel nog onzeker. Pauzeer en hervat je muziek op de telefoon om een nieuwe meting uit te lokken.	Bluetooth status is uncertain after USB recovery. Pause and resume music on your phone to trigger a fresh reading.
+Geen passend basisstation. Open Studio > Verbinding > Apparaatcontrole.	No matching base station. Open Studio > Connection > Device check.
+Meerdere basisstations. Sluit één Nova aan.	Multiple base stations. Connect only one Nova.
+Geen bekende USB-interface	No recognized USB interface
+Meerdere interfaces, bediening geblokkeerd	Multiple interfaces, controls blocked
+Gevonden, wacht op antwoord	Found, waiting for response
+Windows-uitvoer	Windows output
+Gevonden	Found
+Niet beschikbaar	Unavailable
+·     Microfoon	·     Microphone
+(onbevestigd na USB-herstel)	(unconfirmed after USB recovery)
+BT-statusbytes	BT status bytes
+Windows kon de USB-apparaten niet uitlezen. Probeer het opnieuw.	Windows could not read the USB devices. Try again.
+Je kunt dit rapport zelf delen. Het bevat alleen modelcodes en statusgegevens. Nova verstuurt het niet.	You may share this report. It only contains model IDs and status information. Nova does not send it.
+Apparaatcontrole	Device check
+Kopiëren	Copy
+Het iPhone-certificaat verloopt op	The iPhone certificate expires on
+. Vernieuw het via Studio > Telefoon.	. Renew it in Studio > Phone.
+Certificaat verlopen. Open Studio > Telefoon om het te vernieuwen.	Certificate expired. Open Studio > Phone to renew.
+Telefoon:	Phone:
+Maak een certificaat voor dit adres en controleer de vingerafdruk voordat je het vertrouwt.	Create a certificate for this address. Check the fingerprint before trusting it.
+Certificaat verlopen of onleesbaar. Kies Certificaat maken of tonen en daarna Vervangen.	Certificate expired or unreadable. Select Create or show certificate, then Replace.
+Geldig tot	Valid until
+·   Binnenkort vernieuwen	·   Renew soon
+Geen certificaat voor dit adres. Open Studio > Telefoon.	No certificate for this address. Open Studio > Phone.
+TELEFOON    /    LOKAAL HTTPS	PHONE    /    LOCAL HTTPS
+op dezelfde wifi.\r\nToegangscode	on the same Wi-Fi.\r\nAccess code
+Actief zolang Nova draait.	Active while Nova is running.
+Controleer bij de certificaatwaarschuwing eerst de SHA-256-vingerafdruk. Ga alleen verder bij een exacte match.	Check the SHA-256 fingerprint if a certificate warning appears. Proceed only if it matches exactly.
+Pauzeren en certificaat beheren	Pause and manage certificate
+Bediening stoppen en toegang intrekken	Stop remote and revoke access
+Alleen gebruiken op je vertrouwde privénetwerk. Actief zolang Nova draait. Houd de toegangscode privé. Sta uitsluitend privétoegang toe als Windows hierom vraagt.	Use only on your trusted private network. Access lasts while Nova is running. Keep the code private. Allow only private network access if Windows asks.
+Geen lokaal IPv4-adres gevonden.	No local IPv4 address found.
+Opnieuw zoeken	Scan again
+Toegang intrekken	Revoke access
+Automatisch starten met Nova op dit vaste thuisadres	Start automatically with Nova at this home address
+Bediening starten	Start remote
+Maak eerst een vast certificaat voor dit adres.	Create a permanent certificate for this address first.
+Toegang intrekken en automatisch starten uitschakelen	Revoke access and disable automatic startup
+IPHONE    /    OPTIONEEL	IPHONE    /    OPTIONAL
+Certificaat maken of tonen	Create or show certificate
+Kies een lokaal IPv4-adres.	Select a local IPv4 address.
+Geen toegang	Access denied
+Controleer je code.	Check your code.
+Gestopt	Stopped
+• reserve	• spare
+V E R S I E    1 . 1	V E R S I O N    1 . 1
+Taal	Language
+Taalkeuze niet opgeslagen.	Language setting could not be saved.
+reserve	spare
+USB verbonden	USB connected
+Verbonden sinds	Connected since
+Wijziging wordt gecontroleerd.	Checking the change.
+Vernieuwen	Refresh
+Accu bijna leeg	Low battery
+Wissel de accu	Swap batteries
+Controleer de reserveaccu	Check spare battery
+Ongeldig antwoord.	Invalid response.
+microfoon	microphone

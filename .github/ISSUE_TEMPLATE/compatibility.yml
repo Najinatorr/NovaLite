@@ -1,0 +1,30 @@
+name: Hardware compatibility
+description: Report a working or unsupported Nova Pro Wireless setup
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: Do not include device serial numbers, IP addresses, QR codes, certificates or raw logs.
+  - type: input
+    id: model
+    attributes:
+      label: Exact model and variant on the box
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows build and Nova Lite version
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Reviewed report from Studio → Verbinding → Apparaatcontrole en testrapport
+      description: Remove any model IDs for unrelated devices.
+  - type: textarea
+    id: result
+    attributes:
+      label: Steps tried, expected and actual result
+    validations:
+      required: true

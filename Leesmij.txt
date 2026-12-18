@@ -1,0 +1,283 @@
+﻿Nova Lite 1.1.0 | Windows | SteelSeries Arctis Nova Pro Wireless (USB 1038:12E0)
+
+English
+Exit Nova Lite from the system tray. Run NovaLite-1.1.0.msi and open Nova Lite from Start.
+The installer and app are unsigned. This per-user upgrade keeps your preferences and pairing.
+Select Options > Language > EN or click English in Studio. Your selection is saved on this PC.
+Phone control is optional. On your trusted home network, open Studio > Phone, choose the PC's
+local address and start control. Verify the certificate fingerprint before entering the code.
+The phone follows your PC by default. Choose NL or EN on your phone to override it.
+If Bluetooth shows Unknown after reconnecting, pause and resume phone playback.
+
+Nederlands
+Kies Opties > Taal > NL of klik in Studio op Nederlands. De telefoon volgt standaard de pc.
+Je kunt op je telefoon ook apart NL of EN kiezen.
+
+Sluit de vorige versie af via het systeemvak. Installeer NovaLite-1.1.0.msi en open Nova Lite via Start.
+Installatie voor je account in %LOCALAPPDATA%\Programs\NovaLite. De app en MSI zijn niet digitaal ondertekend.
+De instellingen en koppeling blijven in %LOCALAPPDATA%\NovaLite staan, ook na verwijderen.
+Installeer direct over 1.0, 1.0.1 of 1.0.2. Vooraf verwijderen is niet nodig. De installer maakt snelkoppelingen in Start en op het bureaublad.
+Bij de eerste start vanuit de installatie zet Nova een herkenbare, ingeschakelde oude opstartopdracht over.
+Controleer Studio > Opstarten. Als Windows de oude opdracht blokkeert of niet kan lezen, controleer je opstart-apps.
+De geïnstalleerde versie gebruikt NovaLite-Login.lnk in de opstartmap van je Windows-gebruiker.
+Bij een update blijven het bestaande IP-adres, je accugegevens en de iPhone-koppeling bewaard.
+Kies op de telefoonpagina alleen Vervangen als het certificaat echt aan vernieuwing toe is.
+Er is geen online updateserver. Installeer een nieuw MSI-pakket handmatig.
+Verwijder via Windows > Apps > Geïnstalleerde apps. De persoonlijke voorkeuren blijven in je profiel staan.
+Klik tijdens de animatie om deze over te slaan. Bij automatisch starten met Windows blijft de animatie uit.
+De schermvoorbeelden in het bronpakket tonen testgegevens. Gebruik één versie tegelijk.
+
+Compatibiliteit van deze testversie
+Alleen USB 1038:12E0, interface 04, collectie 01 is voor bediening geconfigureerd.
+Controleer Studio > Verbinding > Apparaatcontrole en testrapport. Je hoeft geen logbestand te delen.
+Bij meerdere passende basisstations stopt de USB-bediening. Sluit één basisstation aan.
+Als Bluetooth na USB-herstel op Onbekend blijft staan, pauzeer en hervat je muziek op de telefoon.
+Bij dezelfde oude statuscode kan Nova niet bepalen of de radio echt uitstaat.
+
+Controle na installeren
+1. Open Nova Lite vanuit Start, controleer v1.1.0 en open je iPhone-webapp zonder opnieuw te koppelen.
+2. Kijk bij Studio > Opstarten en controleer bij je volgende Windows-aanmelding of je gekozen venster verschijnt.
+3. Laat Nova bij normaal gebruik draaien om volledige ontlaadstappen te meten. De resterende tijd is een schatting.
+4. Forceer geen USB-storing. Als het basisstation uitvalt, kijk bij Studio > Verbinding naar het logboek.
+
+Telefoonbediening   /   Nova Lite op je beginscherm
+1. Open Studio > Telefoon. Kies hetzelfde pc-adres als voor het vertrouwde iPhone-certificaat.
+   Als dit al werkt, laat het certificaat staan. Reserveer dit IP in de router zodat het gelijk blijft.
+2. Vink desgewenst automatisch starten met Nova aan. Klik op Bediening starten.
+   De vaste poort is 8443. Gebruik alleen je vertrouwde thuisnetwerk. Zet geen poort open naar internet.
+3. Scan de QR-code in Safari. Kies Onthoud deze privételefoon en tik op Verbinden.
+4. Via Delen > Zet op beginscherm kies je Open als webapp en Voeg toe.
+   https://support.apple.com/nl-nl/guide/iphone/iphea86e5236/ios
+5. Open Nova Lite vanaf het beginscherm. Vraagt de app om de code, voer de code uit Studio dan
+   eenmalig opnieuw in en vink Onthoud deze privételefoon aan. De webapp kan eigen opslag hebben.
+6. Nova heeft geen sessietimer meer. De pc moet aanstaan en Nova moet draaien.
+   Bij een onderbreking probeert de geopende webapp opnieuw verbinding te maken.
+   De webapp bewaart alleen de interface in de offline cache. Bediening vereist verbinding.
+   Na wissen van browsergegevens of verlopen van de cookie moet je opnieuw koppelen.
+7. Bediening stoppen trekt ook de toegang voor alle gekoppelde telefoons in. Bij verlies van je telefoon
+   gebruik je deze knop. Alleen afsluiten van Nova bewaart de koppeling voor de volgende start.
+   Een ander pc-adres vereist een nieuwe koppeling, certificaat en beginschermkoppeling.
+   Automatisch starten probeert het gekozen adres bij het openen van Nova en daarna iedere 15 seconden zolang het nog niet bereikbaar is.
+   Als de vaste poort bezet is, sluit dan eerst oudere versies van Nova Lite.
+
+Prestaties en diagnose
+Studio > Prestaties meet het Nova-proces per seconde zolang de pagina zichtbaar is. Opnieuw openen begint een nieuwe meting.
+Het dashboard bewaart minder animatiebeelden en geeft de beeldcache vrij bij Studio, HUD, minimaliseren en verbergen.
+Studio > Verbinding > USB bij opstartfout staat standaard uit. Bij drie gemiste statusmetingen en geen enkel antwoord
+kan Nova na 24 tot 45 seconden eenmaal om Windows-toestemming vragen voor herstel van de USB-bediening.
+Studio > Activiteit leert opnieuw vanaf de eerste volledige stap van 12,5%. Opladen, verbindingsverlies en
+een accuwissel kunnen het leren onderbreken. De resterende tijd is een schatting.
+
+iPhone zonder terugkerende waarschuwing (optioneel, per IP-adres)
+1. Selecteer in Studio > Telefoon het thuisnetwerkadres van de pc. Reserveer dit adres indien mogelijk in je router.
+2. Klik op Certificaat maken of tonen. Stuur alleen het geselecteerde openbare .cer-bestand via je eigen
+   vertrouwde opslag naar de iPhone. Deel geen .bin-bestand. De serversleutel is beveiligd via je Windows-account.
+3. Open het bestand op de iPhone. Controleer in de profieldetails de naam en de volledige SHA-256-vingerafdruk
+   tegen Studio. Stop als controle niet mogelijk is of iets afwijkt. Een vertrouwde root heeft brede bevoegdheden.
+   Nova bewaart de ondertekeningssleutel van deze root niet. Vertrouw nooit een door iemand anders geleverd profiel.
+4. Installeer het gecontroleerde profiel via Instellingen > Profiel gedownload. Ga naar Instellingen > Algemeen >
+   Info > Vertrouwen van certificaten. Schakel volledig vertrouwen alleen voor deze Nova Lite-root in.
+   Apple-handleiding https://support.apple.com/nl-nl/102390
+5. Start de bediening en scan de QR-code. Stop bij een onverwachte waarschuwing.
+   Het scherm bij de QR-code toont de vingerafdruk van het servercertificaat. Die verschilt van de root.
+6. Verwijder bij vervanging, een ander IP-adres, na een jaar of bij stoppen het oude Nova-profiel onder
+   Instellingen > Algemeen > VPN- en apparaatbeheer. Kies bij vervangen opnieuw Certificaat maken of tonen
+   en kies Vervangen. Bij actieve bediening kies je eerst Pauzeren en certificaat beheren. Herhaal de controle en installatie.
+
+1   Studio en Mini-HUD
+Kies Studio > Mini-HUD > Accentkleur kiezen. Sleep in het kleurvlak, kies een kleurstaal of typ een HEX-code.
+De huidige kleur en de gekozen kleur staan naast elkaar. Bij Toepassen wordt de keuze opgeslagen.
+Enter bevestigt en Escape annuleert. De balk toont tot vier widgets. Eén klik opent HUD, dubbelklik opent
+het dashboard, de rechtermuisknop toont snelkeuzes. Uitklappen bij aanwijzen is apart instelbaar.
+
+2   Controleer microfoon en USB
+Controleer Windows-mute eerst in de mixer en daarna via de telefoon. De fysieke knop blijft onafhankelijk.
+Open de microfoontest en praat zonder op Opnemen te klikken. Windows mag nu microfoongebruik melden.
+Na het verlaten van Microfoontest stopt de meting. Test een korte opname en wis deze.
+USB-bediening herstellen is een aparte, experimentele optie voor de besturingsinterface bij uitval.
+De app zet het station niet spanningsloos. Bij een Windows-fout wordt herhalen in deze sessie geblokkeerd.
+Een ontvangen USB-antwoord bevestigt bereikbaarheid. Het bewijst geen fysieke herstart.
+
+3   Telefoon
+Controleer het gekozen netwerkadres. Scan op een vertrouwd thuisnetwerk de QR-code met de telefooncamera.
+De QR-code bevat de persoonlijke toegangscode. Deel geen screenshot. Controleer het certificaat zoals hieronder.
+Het lokale certificaat kan nog een waarschuwing geven. Stop als je de vingerafdruk niet kunt controleren.
+Na Verbinden wordt de weergave ongeveer elke vier seconden vernieuwd zolang de pagina zichtbaar is.
+Kies op de EQ-pagina eerst Eigen curve. Controleer wijzigingen op de pc bij Wijzigingen.
+Bij twijfel kun je de mobiele lijst handmatig vernieuwen.
+
+De schermvoorbeelden en softwaretests gebruiken gesimuleerde waarden. Controleer het resultaat op de echte hardware.
+
+Studio
+Kies Studio boven in de app. Opstarten, F8, regels en telefoonbediening zijn standaard uit.
+Onder Opstarten kun je de gewenste weergave en een vertraging instellen. Klik na het kiezen van de vertraging
+op inschakelen om de opstartopdracht voor je eigen Windows-account te bewaren. Verplaats het programma daarna niet.
+Opties bevat de eerdere algemene instellingen. Studio opent in het hoofdvenster. Klik op het kruisje van Studio om terug te gaan.
+
+Verbinding
+Kies bij opstartproblemen eerst Opnieuw verbinden. De aanvullende controle kan na 12 seconden opnieuw lezen.
+Een actieve SteelSeries-app kan naast Nova Lite draaien. Aanwezigheid alleen bewijst geen conflict.
+Bij aanhoudende uitval kan Windows na bevestiging de HID-bediening van één actieve Nova 1038:12E0 opnieuw starten.
+Dit vraagt beheerrechten en kan geluid tijdelijk onderbreken. De uitkomst staat in het lokale foutenlog.
+Windows opnieuw laten verbinden heeft mogelijk niet hetzelfde effect als de voeding onderbreken.
+Controleer of USB 1 direct op de pc is aangesloten. De app verandert geen algemene USB- of energie-instellingen.
+
+ChatMix en F8
+Bij 100 blijven de originele volumes staan. Schuif naar Game voor minder chat of naar Chat voor minder game.
+De HUD heeft dezelfde regelaar. Bij F8 worden actieve pc-apps tijdelijk verlaagd tot 20% en bij loslaten hersteld
+als hun niveau ondertussen niet handmatig is aangepast. F8 geldt ook buiten Nova Lite en wordt niet geblokkeerd.
+Optioneel wordt Transparant gekozen. Dit schrijft naar het basisstation. Bij onderbreking kan handmatig herstel nodig zijn.
+Vermijd overlappende regels voor dezelfde apps en gelijktijdig gebruik van telefoonmix, ChatMix en F8.
+
+Microfoontest en Activiteit
+De meter werkt zolang het testpaneel open is. Start een opname alleen met de knop voor 5 of 10 seconden.
+De app zoekt een Nova Pro onder de Windows-opnameapparaten. Bij onduidelijke herkenning stopt de test.
+Afspelen gebruikt de standaarduitgang. Bij pagina wisselen of sluiten vervalt de opname.
+De batterijschatting leert na twee gemeten dalingen. Het eerste resultaat is indicatief.
+Bluetooth-activiteit geldt voor de lopende sessie. USB-uitval kan de meting onderbreken.
+
+Basisstation
+De timer is terug te lezen. Controleer OLED-helderheid en schermmodus zelf op het scherm na verzenden.
+Experimenteel op dit model. USB-bron wisselen, lijnuitgang en Bluetooth bij inschakelen worden niet aangestuurd.
+
+Mini-HUD
+Klik op de pijl in de HUD of open Studio > Mini-HUD. Versleep de balk en klik om te vergroten.
+De mini-HUD heeft een vaste indeling van maximaal vier velden. Stel volgorde, richting en kleur in via Studio.
+Schaal en dekking gelden vanaf het opnieuw openen. De normale HUD gebruikt de eigen vier tabbladen.
+
+Regels
+Selecteer een van acht regels, kies voorwaarde en actie en zet hem aan. Verlaat de pagina om de regels te starten.
+Omgekeerd kan ook bij opstarten waar zijn. Een tijdregel is waar vanaf het gekozen hele uur tot middernacht.
+De eerste controle voert een al geldende regel uit. Er is geen automatisch herstel tenzij je daar een regel voor maakt.
+Een EQ- of ANC-regel schrijft op dezelfde manier naar de headset als de gewone keuzelijst.
+
+Telefoon
+Kies je lokale wifi- of ethernetadres, start de lokale HTTPS-server en open het getoonde adres op je telefoon.
+Vergelijk eerst de SHA-256-vingerafdruk met het tijdelijke certificaat. Stop bij twijfel of als je dit niet kunt controleren.
+Vertrouw het tijdelijke servercertificaat nooit als root. Gebruik alleen een vertrouwd privénetwerk en geen port forwarding.
+Tik op Verbinden na het scannen of invoeren van de code. Iedereen met netwerktoegang en de code kan de mixer en headset bedienen.
+Vernieuw na een appwissel of EQ-wijziging. Het paneel toont een momentopname. Na acht onjuiste codes stopt de server.
+Stop via Studio > Telefoon of sluit Nova Lite af. Sluiten van alleen Studio laat de server actief.
+Als Windows de toegang blokkeert, kan het nodig zijn privétoegang voor Nova Lite toe te staan.
+Extra voorkeuren en het begrensde foutenlog staan naast options.txt. Screenshots tonen testwaarden.
+
+Compacte HUD
+Klik naast het logo op HUD of druk in het actieve Nova Lite-venster op Ctrl + H.
+Sleep de titelbalk naar een hoek. De HUD onthoudt de positie en houdt ruimte vrij voor de taakbalk.
+De punaise houdt alleen de HUD boven andere vensters. De voorkeur voor het grote venster blijft apart.
+Met het vierkantje rechtsboven, Ctrl + H of een dubbelklik op de titel keer je terug.
+De HUD is een normaal Windows-venster en kan achter een exclusief schermvullend spel verdwijnen.
+Probeer dan de randloze venstermodus van het spel. Het 3D-model pauzeert in de HUD.
+
+De eerste accu is die in de headset. Klik rechts op de microfoonstatus om de Windows-microfoon te dempen.
+Mixer geeft vier apps tegelijk weer. Scroll of gebruik de pijlen voor meer apps. Klik op een icoon om te dempen.
+Headset en EQ gebruiken dezelfde instellingen als het grote venster. Kies Eigen curve voor handmatige aanpassingen.
+Bluetooth regelt de telefoonmix. Het schuifjesicoon bovenin opent de algemene instellingen en de geschiedenis.
+De meegeleverde schermvoorbeelden gebruiken gesimuleerde waarden.
+
+USB-herstel bij opstarten
+Nova Lite wacht bij een time-out langer op antwoord en probeert vanzelf de verbinding te herstellen.
+Bij een mislukte leesactie worden geen eerder ingestelde waarden teruggeschreven.
+Status B0 betekent dat het uitlezen van de status mislukt. Instellingen 20 betreft het instellingenrapport.
+Bij Alleen status beschikbaar blijven de ontvangen accustand, microfoonstatus en Bluetooth-status zichtbaar.
+De bediening van de headset komt terug zodra ook de instellingen ontvangen zijn. De Windows-mixer staat hier los van.
+Klik op het ronde pijltje bij Headset of druk op F5 om opnieuw te lezen. F5 vernieuwt ook de mixer.
+Bij aanhoudende problemen, sluit oudere Nova Lite-vensters af, controleer de geselecteerde pc-ingang
+en sluit USB 1 van het basisstation rechtstreeks op de pc aan. Controleer de melding in Wijzigingen.
+Ondersteuning https://support.steelseries.com/hc/en-us/articles/38841162115981-Why-isn-t-my-Nova-Pro-Wireless-showing-up-in-GG
+
+2,4 GHz en Bluetooth
+De twee tabbladen veranderen je verbinding niet. Houd 2,4 GHz aan voor Discord op de pc.
+Stuur geluid vanaf je telefoon via Bluetooth rechtstreeks naar Arctis Nova Pro Wireless.
+De echte telefoonvolumeknop zit op je telefoon. Bij bellen of een app die de microfoon gebruikt kan de audioroute veranderen.
+De telefoonmix verlaagt de bestaande hoorbare Nova-sessies in Windows tot 25, 50 of 75 procent van hun huidige stand.
+De afzonderlijke Discord-desktopapp blijft gelijk. Discord in een browsertab valt onder die browser.
+Volume herstellen of normaal afsluiten zet de nog bereikbare, intussen ongewijzigde sessies terug.
+Later gestarte sessies worden niet automatisch verlaagd. Windows kan het lagere volume onthouden als een app voortijdig sluit.
+De Bluetooth-status bovenin en in het systeemvak gebruikt de laatste twee bytes van het getoonde USB-veld.
+01-00 = Uit. 04-02 = Niet verbonden (Bluetooth staat aan). 04-01 = Verbonden zonder actieve audio.
+04-04 = Speelt af. Andere combinaties of USB-uitval geven Onbekend. Dit volgt de praktijktest met deze headset.
+De app toont geen apparaatnaam en bedient de telefoon niet.
+Met Waarde vastleggen kun je twee metingen vergelijken zonder instellingen te wijzigen.
+
+Automatische telefoonmix (standaard uit)
+Open Bluetooth, kies 25%, 50% of 75% en klik op Automatisch uit om de functie in te schakelen.
+Bij Speelt af verlaagt Nova Lite de huidige pc-apps tot het gekozen percentage. Zo wordt 80% bij 50% dus 40%.
+De aparte Discord-app blijft gelijk. De app herstelt de nog bereikbare en intussen ongewijzigde volumes zodra
+de headset geen 04-04 meer meldt, bij uitschakelen van de optie en bij normaal afsluiten.
+Met Volume herstellen kun je eerder terug. De automatische mix wacht dan op de volgende afspeelsessie.
+De voorkeur en het gekozen percentage blijven bewaard. Handmatig gestart zachter zetten blijft handmatig.
+
+Algemene instellingen
+Altijd op de voorgrond, de draaiende headset, een accuwaarschuwing en een optionele sneltoets.
+Ctrl + Alt + M werkt alleen na inschakelen en bedient de Windows-microfoon van de Nova.
+Je voorkeuren worden bewaard in %LOCALAPPDATA%\NovaLite\options.txt.
+Het systeemvakicoon wordt rood als de headset of Windows de microfoon dempt.
+
+Microfoonstatus
+Bij de accu zie je of de headsetknop, Windows of beide de microfoon dempen.
+De Windows-microfoon rechts regelt uitsluitend de demping in Windows. De fysieke knop blijft onafhankelijk.
+Wanneer Microfoontest open is, worden korte audioblokken verwerkt. Alleen een handmatig gestarte test kan worden afgespeeld. Bij een open venster is het interval
+ongeveer 110 ms, in het systeemvak 450 ms. USB-wijzigingen en opnieuw verbinden kunnen extra tijd kosten.
+Beweeg de muis over het pictogram in het systeemvak om de laatste status te lezen.
+Demping binnen afzonderlijke apps zoals Discord valt buiten deze indicator.
+
+Het 3D-model rechts in het batterijvak draait automatisch. Klik erop om te pauzeren of te hervatten.
+De app bouwt de headset op uit geometrie, gebaseerd op de twee aangeleverde productfoto’s.
+Dit is een eigen benadering van de zwarte Nova Pro Wireless, geen officieel CAD-model.
+De draaiing stopt bij minimaliseren en tijdens het lezen van de wijzigingsgeschiedenis.
+Dubbelklik bovenin of klik op het vierkantje om de werkruimte tot de taakbalk te vullen.
+
+Bediening van het glazen venster
+Sleep aan de bovenrand om het venster te verplaatsen. Dubbelklik om te vergroten of te herstellen.
+Het minteken verbergt het venster in het systeemvak. Klik op het Nova-pictogram om terug te keren.
+Het kruisje sluit de app. Je kunt ook Alt+F4 gebruiken.
+Klik op het headset- of mixer-ververspictogram om opnieuw te lezen. F5 ververst beide.
+Klik op Wijzigingen voor de laatste controles. Escape sluit een menu of het overzicht.
+Selecteer Eigen curve en versleep de tien punten, of zet de aanwijzer op een band en scroll.
+Klik op het icoon van een app om die app te dempen. Het groene stipje geeft een geluidspiek aan.
+Scroll binnen de mixer voor meer apps. Met Tab, pijltjestoetsen en Enter kun je ook navigeren.
+De glasstijl is in de app getekend. Er is geen bureaubladvervaging, webbrowser of extra runtime nodig.
+NovaLite-1.1.0.png is een voorbeeld met gesimuleerde waarden. De app is zelfstandig te gebruiken.
+
+Headset
+Bij het openen en bij Opnieuw lezen vraagt de app uitsluitend de actuele headsetwaarden op.
+Wijzigingen links worden automatisch naar het basisstation geschreven. Snel opeenvolgende
+keuzes worden gebundeld (120 ms of 280 ms voor de curve). Ook bij het sluiten wacht de app
+tot de laatste wijziging is verwerkt. Kies de vorige waarde om een wijziging terug te draaien.
+Transparantie is instelbaar in modus Transparant. De tien banden zijn instelbaar bij Eigen curve.
+De headset kan een waarde weigeren of vertraagd terugmelden. Na maximaal vier controles toont
+de app de teruggelezen waarde. Bij een afwijking blijven de andere instellingen beschikbaar.
+Klik op Wijzigingen voor de laatste 40 controles van deze sessie, met gevraagde en gemelde waarde.
+Bij uitval van USB probeert Nova Lite opnieuw te lezen. Controleer bij blijvende uitval de USB-kabel,
+zet de headset aan en klik op Opnieuw lezen. Klik hier ook na fysieke wijzigingen op het basisstation.
+
+Mixer
+Discord (2) betekent twee herkende audiosessies op de Nova. De Discord-schuif zet video en spraak
+samen op hetzelfde Windows-volume. Demping geldt voor beide. Een groene naam geeft een gemeten
+geluidspiek aan als Windows de meting ondersteunt. Terwijl het venster zichtbaar is, controleert de
+app elke 1,6 seconde op nieuwe sessies. Een nieuwe Discord-sessie wordt zo nodig verlaagd naar de
+laatste ingestelde stand. Bij minimaliseren pauzeert de controle. Open de app om opnieuw te scannen.
+Speel een video in de Discord-desktopapp af. Blijft Discord stil in de mixer, kijk welke rij groen wordt.
+Discord in een browsertab valt onder die browser. Alleen Windows-audio via de Nova wordt geregeld.
+Alle apps verandert de volumes in verhouding. Windows kan app-volumes bewaren bij afsluiten.
+De fysieke volumeknop en fysieke microfoondemping blijven los van de Windows-instellingen.
+Minimaliseer voor het systeemvak. Rechtsklik op het pictogram voor microfoondemping of afsluiten.
+
+Tests en broncode
+De nieuwe functies zijn getest met gesimuleerde USB-antwoorden en audiosessies.
+Zelf bouwen in PowerShell met .NET Framework 4.8
+$csc="$env:windir\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+& $csc /resource:English.tsv,English.tsv /r:System.Web.Extensions.dll /r:System.Security.dll /r:Microsoft.CSharp.dll /win32icon:Nova.ico /target:winexe /optimize+ /out:NovaLite.exe Nova.cs Auto.cs Mixer.cs Sessions.cs Glass.cs Paint.cs Headset.cs LiveMic.cs Tools.cs Hud.cs Studio.cs Remote.cs Recorder.cs Accent.cs Pairing.cs V16.cs Launch.cs Release.cs Compatibility.cs Language.cs
+& $csc /resource:English.tsv,English.tsv /r:System.Web.Extensions.dll /r:System.Security.dll /r:Microsoft.CSharp.dll /out:Validation.exe /main:Validation Nova.cs Auto.cs Mixer.cs Sessions.cs Glass.cs Paint.cs Headset.cs LiveMic.cs Tools.cs Hud.cs Studio.cs Remote.cs Recorder.cs Accent.cs Pairing.cs V16.cs Launch.cs Release.cs Compatibility.cs Language.cs Validate.cs Regression.cs NewChecks.cs
+.\Validation.exe
+Protocolreferentie https://github.com/TimP4w/HaloDaemon-plugins/blob/main/steelseries_arctis/docs/protocol.md
+
+& $csc /resource:English.tsv,English.tsv /r:System.Web.Extensions.dll /r:System.Security.dll /r:Microsoft.CSharp.dll /out:UiVerify.exe /main:UiVerify Nova.cs Auto.cs Mixer.cs Sessions.cs Glass.cs Paint.cs Headset.cs LiveMic.cs Tools.cs Hud.cs Studio.cs Remote.cs Recorder.cs Accent.cs Pairing.cs V16.cs Launch.cs Release.cs Compatibility.cs Language.cs Validate.cs Regression.cs NewChecks.cs UITest.cs
+.\UiVerify.exe
+
+
+
+
+SteelSeries handleiding: https://support.steelseries.com/hc/en-us/article_attachments/6467304323085/Nova_Pro_WL_Guide.pdf
+
