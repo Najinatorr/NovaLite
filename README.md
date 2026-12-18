@@ -1,3 +1,4 @@
+![Nova Lite - Your headset. Your mix.](docs/banner.png)
 # Nova Lite
 
 ![Release](https://img.shields.io/github/v/release/Najinatorr/NovaLite)
